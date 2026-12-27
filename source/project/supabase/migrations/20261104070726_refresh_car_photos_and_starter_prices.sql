@@ -1,0 +1,15 @@
+UPDATE cars SET photo_url = 'https://images.pexels.com/photos/39993344/pexels-photo-39993344.jpeg?auto=compress&cs=tinysrgb&h=650&w=940' WHERE brand = 'Porsche' AND name = '911';
+UPDATE cars SET photo_url = 'https://images.pexels.com/photos/26180142/pexels-photo-26180142.jpeg?auto=compress&cs=tinysrgb&h=650&w=940' WHERE brand = 'Hyundai' AND name = 'Ioniq 5';
+UPDATE cars SET photo_url = 'https://images.pexels.com/photos/32911908/pexels-photo-32911908.jpeg?auto=compress&cs=tinysrgb&h=650&w=940' WHERE brand = 'Mazda' AND name = '6';
+UPDATE cars SET photo_url = 'https://images.pexels.com/photos/32343272/pexels-photo-32343272.jpeg?auto=compress&cs=tinysrgb&h=650&w=940' WHERE brand = 'Skoda' AND name = 'Fabia';
+UPDATE cars SET photo_url = 'https://images.pexels.com/photos/19454579/pexels-photo-19454579.jpeg?auto=compress&cs=tinysrgb&h=650&w=940' WHERE brand = 'Lexus' AND name = 'ES';
+UPDATE cars SET photo_url = 'https://images.pexels.com/photos/17455633/pexels-photo-17455633.jpeg?auto=compress&cs=tinysrgb&h=650&w=940' WHERE brand = 'Mercedes' AND name = 'V-Class';
+UPDATE cars SET photo_url = 'https://images.pexels.com/photos/6920645/pexels-photo-6920645.jpeg?auto=compress&cs=tinysrgb&h=650&w=940' WHERE brand = 'Audi' AND name = 'A8';
+UPDATE cars SET photo_url = 'https://images.pexels.com/photos/18029642/pexels-photo-18029642.jpeg?auto=compress&cs=tinysrgb&h=650&w=940' WHERE brand = 'BMW' AND name = '7 Series';
+UPDATE cars SET photo_url = 'https://images.pexels.com/photos/12090775/pexels-photo-12090775.jpeg?auto=compress&cs=tinysrgb&h=650&w=940' WHERE brand = 'Citroen' AND name = 'SpaceTourer';
+UPDATE cars SET photo_url = 'https://images.pexels.com/photos/17451051/pexels-photo-17451051.jpeg?auto=compress&cs=tinysrgb&h=650&w=940' WHERE brand = 'Ford' AND name = 'Transit';
+UPDATE cars SET price = 400 WHERE brand = 'Hyundai' AND name = 'i10';
+UPDATE cars SET price = 450 WHERE brand = 'Kia' AND name = 'Picanto';
+UPDATE cars SET price = 700 WHERE brand = 'Renault' AND name = 'Logan';
+UPDATE cars SET price = 900 WHERE brand = 'Skoda' AND name = 'Fabia';
+UPDATE cars SET price = 1000 WHERE brand = 'Volkswagen' AND name = 'Polo';

@@ -1,0 +1,13 @@
+{
+  "projectId": "72189415",
+  "functions": {
+    "spotify-search": {
+      "hasChanged": false,
+      "hash": "afc1f4d537fdf32da3edee3dcbe38c5a1e1114e5e1adb0d05c9d918cfe35b0f4"
+    },
+    "spotify-token": {
+      "hasChanged": false,
+      "hash": "be868dc5cbce9c945b06e23dd105ba3d77f45c02244421c5032385d73aad6474"
+    }
+  }
+}
